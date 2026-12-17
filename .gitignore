@@ -1,3 +1,5 @@
-/Debug/
-/Release/
-/.metadata/
+Debug/
+Release/
+.metadata/
+* Debug.launch
+* Debug.cfg
